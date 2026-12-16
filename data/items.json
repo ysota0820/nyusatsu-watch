@@ -11596,5 +11596,36 @@
    "relevant": false
   },
   "judged_at": "2026-12-16T11:55+09:00"
+ },
+ {
+  "id": "s1",
+  "source": "糸満市",
+  "title": "広報いとまん印刷製本等業務委託に係る公募型プロポーザルの実施について",
+  "url": "https://www.city.itoman.lg.jp/soshiki/5/41398.html",
+  "published": "2026-12-16",
+  "summary": "広報いとまん　印刷製本　公募　募集　委託　プロポーザル",
+  "pdf_only": false,
+  "rank": "excluded",
+  "days_left": 56,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "creative",
+   "amount_jpy": 21670000,
+   "amount_known": true,
+   "deadline": "2027-02-10",
+   "deadline_known": true,
+   "method": "プロポーザル",
+   "qualification_needed": true,
+   "region_limit": "県内",
+   "experience_required": true,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "low",
+   "reason": "委託上限額が2,167万円であり1000万円を超えているため除外。",
+   "id": "s1",
+   "relevant": false
+  },
+  "judged_at": "2026-12-16T23:11+09:00"
  }
 ]
