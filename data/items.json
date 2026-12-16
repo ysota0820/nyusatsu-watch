@@ -11565,5 +11565,36 @@
    "relevant": false
   },
   "judged_at": "2026-12-15T16:07+09:00"
+ },
+ {
+  "id": "s1",
+  "source": "那覇市",
+  "title": "「小中学校角椅子の購入」に係る制限付一般競争入札の実施",
+  "url": "https://www.city.naha.okinawa.jp/business/touroku/1003844/1010980/1013426.html",
+  "published": "2026-12-15",
+  "summary": "",
+  "pdf_only": false,
+  "rank": "B",
+  "days_left": 7,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "other",
+   "amount_jpy": null,
+   "amount_known": false,
+   "deadline": "2026-12-23",
+   "deadline_known": true,
+   "method": "一般競争",
+   "qualification_needed": true,
+   "region_limit": "不明",
+   "experience_required": false,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "low",
+   "reason": "除外条件である物品購入（角椅子の購入）に該当するため。",
+   "id": "s1",
+   "relevant": false
+  },
+  "judged_at": "2026-12-16T11:55+09:00"
  }
 ]
