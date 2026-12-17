@@ -11720,5 +11720,67 @@
    "relevant": false
   },
   "judged_at": "2026-12-17T11:37+09:00"
+ },
+ {
+  "id": "s1",
+  "source": "大宜味村",
+  "title": "一般競争入札（条件付き）の実施について（大宜味村洪水ハザードマップ作成業務委託）",
+  "url": "https://www.vill.ogimi.okinawa.jp/soshiki/somu/gyomu/nyusatsu_keiyaku/1675.html",
+  "published": "2026-12-16",
+  "summary": "",
+  "pdf_only": false,
+  "rank": "A",
+  "days_left": null,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "creative",
+   "amount_jpy": 0,
+   "amount_known": false,
+   "deadline": null,
+   "deadline_known": false,
+   "method": "一般競争",
+   "qualification_needed": true,
+   "region_limit": "県内",
+   "experience_required": true,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "mid",
+   "reason": "ハザードマップのデータ作成・広報物制作業務のため受注可能性あり。",
+   "id": "s1",
+   "relevant": true
+  },
+  "judged_at": "2026-12-17T17:55+09:00"
+ },
+ {
+  "id": "s2",
+  "source": "本部町",
+  "title": "旧上本部飛行場跡地利用調査委員会公募委員の募集締切及び選定について",
+  "url": "https://www.town.motobu.okinawa.jp/doc/2026121700016/",
+  "published": "2026-12-17",
+  "summary": "令和8年12月3日から12月11日まで実施しておりました「旧上本部飛行場跡地利用調査委員会」の公募委員の募集は令和8年12月11日をもって締め切りました。\n\n今回の募集では、定員4名以内に対し、12名のご応募をいただきました。\n\n多数のご応募をいただき、誠にありがとうございました。\n\n今後は、同委員会の委員長及び委員4名による選定を行います。\n\n選定結果につきましては、選定終了後、応募者ご本人へ通知いたします。",
+  "pdf_only": false,
+  "rank": "B",
+  "days_left": -6,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "other",
+   "amount_jpy": 0,
+   "amount_known": false,
+   "deadline": "2026-12-11",
+   "deadline_known": true,
+   "method": "不明",
+   "qualification_needed": false,
+   "region_limit": "不明",
+   "experience_required": false,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "low",
+   "reason": "個人向け委員募集の選定結果であり業務委託案件ではないため。",
+   "id": "s2",
+   "relevant": false
+  },
+  "judged_at": "2026-12-17T17:55+09:00"
  }
 ]
