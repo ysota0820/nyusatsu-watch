@@ -11782,5 +11782,36 @@
    "relevant": false
   },
   "judged_at": "2026-12-17T17:55+09:00"
+ },
+ {
+  "id": "s1",
+  "source": "本部町",
+  "title": "(仮称)もとぶオアシス運営検討委員会 公募委員の募集について",
+  "url": "https://www.town.motobu.okinawa.jp/doc/2026121800020/",
+  "published": "2026-12-18",
+  "summary": "本部町では、令和10年度の開業を目指し「（仮称）もとぶオアシス」を整備しています。\n運営のあり方を町民の皆さんと一緒に考えるため、運営組織委員会を立ち上げ、委員の一部を公募します。\n\n「町の拠点づくりに携わりたい」という皆さまのご応募を、お待ちしております。\n詳しい内容、応募方法は以下の資料をご確認ください。\n\n(仮称)もとぶオアシス運営検討委員会_公募委員募集要項[PDF：137KB]\n\n\n\n \n\n応募方法　※1月5日(火)締切\n\nこちらのフォームよりご回答、または（様式1）申込用紙の提出にて申し込みください。\n\n\n\n（様式1）公募委員申込用紙[DOCX：36.2KB]\n\nお問い合わせ\n\n〒905-0292　沖縄県国頭郡本部町字東5番地\n本部町役場 企画商工観光課　重点政策班　\nTEL：0980-47-2702　\nメール：seisaku@town.motobu.okinawa.jp",
+  "pdf_only": false,
+  "rank": "B",
+  "days_left": 18,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "other",
+   "amount_jpy": null,
+   "amount_known": false,
+   "deadline": "2027-01-05",
+   "deadline_known": true,
+   "method": "不明",
+   "qualification_needed": false,
+   "region_limit": "市内",
+   "experience_required": false,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "low",
+   "reason": "町民個人を対象とした委員募集であり法人の受注対象外のため。",
+   "id": "s1",
+   "relevant": false
+  },
+  "judged_at": "2026-12-18T17:52+09:00"
  }
 ]
