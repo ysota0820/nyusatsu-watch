@@ -766,7 +766,10 @@
   "https://www.pref.okinawa.lg.jp/kensei/jinji/1016520/1016612/1022582/1035044.html",
   "https://www.pref.okinawa.lg.jp/kyoiku/edu/1008490/1008535/1008610/1008625/1042451.html",
   "https://www.pref.okinawa.lg.jp/machizukuri/doboku/1013979/1036020/1042436.html",
-  "https://www.pref.okinawa.lg.jp/shigoto/nyusatsukeiyaku/1015342/1025082/1038049/1042444.html"
+  "https://www.pref.okinawa.lg.jp/shigoto/nyusatsukeiyaku/1015342/1025082/1038049/1042444.html",
+  "https://www.pref.okinawa.lg.jp/kyoiku/kaigofukushi/1007256/1042488.html",
+  "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042336.html",
+  "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014932/1014936/1039425/1042323.html"
  ],
  "那覇市": [
   "https://www.city.naha.okinawa.jp/fukusi/shakaifukushi/1003447/1011985.html",
@@ -1656,7 +1659,9 @@
   "https://www.city.ginowan.lg.jp/soshiki/kenko/1/jigyousha/18643.html",
   "https://www.city.ginowan.lg.jp/soshiki/keizai/5/ginowansyouhiseikatsucenter/21137.html",
   "https://www.city.ginowan.lg.jp/soshiki/kenko/1/2/3/7413.html",
-  "https://www.city.ginowan.lg.jp/soshiki/kikaku/projectsuishinshitsu/communitykyoyofukugoshisetsu/21130.html"
+  "https://www.city.ginowan.lg.jp/soshiki/kikaku/projectsuishinshitsu/communitykyoyofukugoshisetsu/21130.html",
+  "https://www.city.ginowan.lg.jp/soshiki/kensetsu/1/sisetukakari_2/21141.html",
+  "https://www.city.ginowan.lg.jp/soshiki/keizai/1/1/2/21117.html"
  ],
  "沖縄市": [
   "https://www.city.okinawa.okinawa.jp/k027/p00003.html",
@@ -2396,7 +2401,8 @@
   "https://www.city.urasoe.lg.jp/doc/2026122100068/",
   "https://www.city.urasoe.lg.jp/doc/2026122100051/",
   "https://www.city.urasoe.lg.jp/doc/2026041300044/",
-  "https://www.city.urasoe.lg.jp/doc/2026120300019/"
+  "https://www.city.urasoe.lg.jp/doc/2026120300019/",
+  "https://www.city.urasoe.lg.jp/bbs/2026122200010/"
  ],
  "名護市": [
   "https://www.city.nago.okinawa.jp/articles/2026073100018/",
@@ -4413,7 +4419,8 @@
   "https://www.chatan.jp/seikatsuguide/shushoku_rodo/oshirase/R6hakari.html",
   "https://www.chatan.jp/choseijoho/annai/seisou_keibi_nyusatu.html",
   "https://www.chatan.jp/kosodate/plaza/oshirase/nennatunensikyuukan.html",
-  "https://www.chatan.jp/seikatsuguide/gomi_recycle/oshirase/20261217.html"
+  "https://www.chatan.jp/seikatsuguide/gomi_recycle/oshirase/20261217.html",
+  "https://www.chatan.jp/kosodate/plaza/oshirase/R9_kanaihoruyoyaku.html"
  ],
  "北中城村": [
   "https://www.vill.kitanakagusuku.lg.jp/kakuka/kikaku/chiiki/chiiki/787.html",
@@ -5193,6 +5200,8 @@
   "https://www.town.yaese.lg.jp/docs/2026120700017/",
   "https://www.town.yaese.lg.jp/docs/2026121400015/",
   "https://www.town.yaese.lg.jp/docs/2026121400022/",
-  "https://www.town.yaese.lg.jp/docs/2026121700030/"
+  "https://www.town.yaese.lg.jp/docs/2026121700030/",
+  "https://www.town.yaese.lg.jp/docs/2026121700016/",
+  "https://www.town.yaese.lg.jp/docs/2026122200027/"
  ]
 }
