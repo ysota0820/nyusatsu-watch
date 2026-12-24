@@ -11843,5 +11843,36 @@
   "judge_failed": true,
   "verdict": {},
   "judged_at": "2026-12-21T18:43+09:00"
+ },
+ {
+  "id": "s1",
+  "source": "糸満市",
+  "title": "【糸満市立中央図書館建築物定期報告業務】入札に関する資料等について",
+  "url": "https://www.city.itoman.lg.jp/soshiki/35/36211.html",
+  "published": "2026-12-24",
+  "summary": "",
+  "pdf_only": false,
+  "rank": "B",
+  "days_left": null,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "other",
+   "amount_jpy": null,
+   "amount_known": false,
+   "deadline": null,
+   "deadline_known": false,
+   "method": "一般競争",
+   "qualification_needed": true,
+   "region_limit": "不明",
+   "experience_required": false,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "low",
+   "reason": "建築物定期報告業務であり、得意分野対象外のため。",
+   "id": "s1",
+   "relevant": false
+  },
+  "judged_at": "2026-12-25T00:08+09:00"
  }
 ]
