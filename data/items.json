@@ -11874,5 +11874,36 @@
    "relevant": false
   },
   "judged_at": "2026-12-25T00:08+09:00"
+ },
+ {
+  "id": "s1",
+  "source": "本部町",
+  "title": "令和９年度　提案型まちづくり事業の公募について",
+  "url": "https://www.town.motobu.okinawa.jp/doc/2026122400014/",
+  "published": "2026-12-25",
+  "summary": "町内における新たなコンテンツを創造し、地域振興又は、観光振興のまちづくりを実現することを目的に、下記のとおり事業の公募を行います。\n\n対象事業：当該事業を実施することにより、継続的に地域振興又は、観光振興に伴う誘客につながることが期待できる事業\n\n対象団体：法人格を持たない任意の団体で、かつ、本部町に事務所を置く団体。\n　　　　（8団体程度）\n\n補 助 額：一団体あたり上限100万円\n　　　　※人件費や個人及び団体の資産形成、食糧費、建設費等は補助対象外\n\n申請期間：令和8年12月25日（金）～令和9年2月12日（金）\n　　　　　申請締切は最終日、本部町役場に17時必着となります。\n\n申請書類：申請書（様式第1号）、事業計画書（様式第1号その2）、見積書、カタログ、任意団体の規約など\n\n　　　　※申請様式は、本部町役場企画商工観光課又は、下記から取得して下さい。\n\n　　様式第１号[DOC：11KB]\n\n　　様式第1号その2[XLSX：15.6KB]\n\n　　提案型まちづくり事業補助金交付要綱[PDF：110KB]\n\n　　R9_手続き流...",
+  "pdf_only": false,
+  "rank": "B",
+  "days_left": 49,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "other",
+   "amount_jpy": 1000000,
+   "amount_known": true,
+   "deadline": "2027-02-12",
+   "deadline_known": true,
+   "method": "プロポーザル",
+   "qualification_needed": true,
+   "region_limit": "市内",
+   "experience_required": false,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "low",
+   "reason": "本部町内に事務所を置く任意団体限定の補助金公募のため対象外。",
+   "id": "s1",
+   "relevant": false
+  },
+  "judged_at": "2026-12-25T09:50+09:00"
  }
 ]
