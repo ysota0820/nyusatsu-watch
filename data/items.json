@@ -11998,5 +11998,36 @@
    "relevant": false
   },
   "judged_at": "2026-12-26T00:14+09:00"
+ },
+ {
+  "id": "s1",
+  "source": "沖縄市",
+  "title": "令和9年度「広報おきなわ」作成等業務委託に係る公募型プロポーザルの実施について",
+  "url": "https://www.city.okinawa.okinawa.jp/k003-002/contents/p00008.html",
+  "published": "2026-12-27",
+  "summary": "広報おきなわ作成等業務を委託するにあたり、広く企画提案を募集し、最も適切な者を受注者候補として選定します。",
+  "pdf_only": false,
+  "rank": "A",
+  "days_left": 21,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "creative",
+   "amount_jpy": null,
+   "amount_known": false,
+   "deadline": "2027-01-18",
+   "deadline_known": true,
+   "method": "プロポーザル",
+   "qualification_needed": true,
+   "region_limit": "不明",
+   "experience_required": true,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "low",
+   "reason": "広報誌の作成等業務であり、得意分野(c)の広報物制作に該当するため。",
+   "id": "s1",
+   "relevant": true
+  },
+  "judged_at": "2026-12-28T00:16+09:00"
  }
 ]
