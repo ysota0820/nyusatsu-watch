@@ -12029,5 +12029,36 @@
    "relevant": true
   },
   "judged_at": "2026-12-28T00:16+09:00"
+ },
+ {
+  "id": "s1",
+  "source": "沖縄市",
+  "title": "［具志川処理区］池原処理分区設計業務委託に係るプロポーザルの実施について",
+  "url": "https://www.city.okinawa.okinawa.jp/k058/contents/p00041.html",
+  "published": "2026-12-27",
+  "summary": "",
+  "pdf_only": false,
+  "rank": "B",
+  "days_left": 35,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "other",
+   "amount_jpy": null,
+   "amount_known": false,
+   "deadline": "2027-02-01",
+   "deadline_known": true,
+   "method": "プロポーザル",
+   "qualification_needed": true,
+   "region_limit": "不明",
+   "experience_required": true,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "low",
+   "reason": "下水道の設計業務であり土木・建設工事系のため対象外。",
+   "id": "s1",
+   "relevant": false
+  },
+  "judged_at": "2026-12-28T08:41+09:00"
  }
 ]
