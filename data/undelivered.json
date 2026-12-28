@@ -56,5 +56,35 @@
    "id": "s1",
    "relevant": true
   }
+ },
+ {
+  "id": "s2",
+  "source": "西原町",
+  "title": "制限付一般競争入札の実施について（西原町避難誘導マップ更新業務委託）",
+  "url": "https://www.town.nishihara.okinawa.jp/soshiki/4/17421.html",
+  "published": "2026-12-28",
+  "summary": "",
+  "pdf_only": false,
+  "rank": "A",
+  "days_left": 18,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "creative",
+   "amount_jpy": null,
+   "amount_known": false,
+   "deadline": "2027-01-15",
+   "deadline_known": true,
+   "method": "一般競争",
+   "qualification_needed": true,
+   "region_limit": "県内",
+   "experience_required": true,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "mid",
+   "reason": "避難誘導マップ更新等の広報物制作・編集業務のため受注可能。",
+   "id": "s2",
+   "relevant": true
+  }
  }
 ]
