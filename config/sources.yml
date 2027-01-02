@@ -92,7 +92,7 @@ sources:
   feed: https://www.vill.higashi.okinawa.jp/cgi-bin/feed.php?siteNew=1
   method: feed
   status: ok
-  fail_streak: 10
+  fail_streak: 11
 - name: 今帰仁村
   top: https://www.nakijin.jp/
   feed: https://www.nakijin.jp/cgi-bin/feed.php?siteNew=1
